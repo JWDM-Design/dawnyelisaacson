@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dawnyel Isaacson | Maps and data analysis</title>
+  <meta name="description" content="Portfolio of Dawnyel Isaacson: web maps, GIS, and data analysis projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="site-header">
+    <a class="brand" href="./" id="brand">Dawnyel Isaacson</a>
+    <nav class="site-nav" id="nav" aria-label="Main"></nav>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-name">
+    <svg class="hero-map" id="hero-map" aria-hidden="true" focusable="false"></svg>
+    <div class="hero-text">
+      <h1 id="hero-name"></h1>
+      <p class="tagline" id="tagline"></p>
+      <p class="coords">32.7157° N, 117.1611° W<span>San Diego, California</span></p>
+    </div>
+    <div class="pins" id="pins" aria-label="Projects on the map"></div>
+  </section>
+
+  <main>
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Projects</h2>
+        <p>Each project shows where the data came from, how I processed it, and how the visuals came together.</p>
+      </div>
+      <ul class="project-list" id="project-list"></ul>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p id="about-text"></p>
+      <ul class="contact" id="contact"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p id="footer-text"></p>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
