@@ -8,10 +8,10 @@ window.SITE = {
   name: "Dawnyel Isaacson",
 
   // One or two sentences under your name at the top of the page.
-  tagline: "Web maps and data analysis. I take messy location data, clean it up, and turn it into maps and charts people can actually use.",
+  tagline: "Collecting, aggregating, and visualizing data. I transforms complex concepts into easy to understand visuals resulting in reliable, decision-ready insights.",
 
   // The "About" section near the bottom of the page.
-  about: "I'm studying business data analytics at San Diego State University, where I work across GIS, web mapping, and Python. I like projects that start with a real question about a place and end with something you can click on and explore.",
+  about: "With a master's in Big Data Analytics from San Diego State University combined with 27 years in the Nuclear Industry. I like projects that start with a real questions and end with click on and explore insightful data visualizations.",
 
   // GitHub username. When you rename your account, change ONLY this line
   // to "dawnyelisaacson" and every project link updates automatically.
