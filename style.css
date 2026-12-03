@@ -147,7 +147,7 @@ h1, h2, h3 { line-height: 1.1; margin: 0; }
 }
 .pin:hover .pin-label, .pin:focus-visible .pin-label { opacity: 1; transform: none; }
 .pin:hover svg, .pin:focus-visible svg { transform: translateY(-3px); }
-@media (max-width: 1000px) { .pins { display: none; } }
+@media (max-width: 1250px) { .pins { display: none; } }
 
 /* ---------- Sections ---------- */
 main { padding: 0 var(--gutter); }
