@@ -262,3 +262,13 @@ h2 {
 .gallery img { width: 100%; border-radius: 4px; border: 1px solid var(--line); display: block; }
 .gallery figcaption { font-size: var(--step--1); color: var(--slate); margin-top: .5rem; }
 .missing { padding: 4rem 0; }
+
+.headshot {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--mint);
+  margin-bottom: 1.5rem;
+  display: block;
+}
