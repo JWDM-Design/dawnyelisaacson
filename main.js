@@ -158,8 +158,8 @@
     PROJECTS.forEach(function (p) {
       var x, y, tries = 0;
       do {
-        x = 72 + r() * 23; y = 18 + r() * 58; tries++;
-      } while (tries < 40 && placed.some(function (q) { return Math.hypot(q[0] - x, (q[1] - y) * 0.6) < 9; }));
+        x = 78 + r() * 18; y = 10 + r() * 80; tries++;
+      } while (tries < 40 && placed.some(function (q) { return Math.hypot(q[0] - x, (q[1] - y) * 0.6) < 13; }));
       placed.push([x, y]);
       var a = el("a", { class: "pin", href: projectUrl(p), "aria-label": p.title });
       a.style.left = x + "%"; a.style.top = y + "%";
