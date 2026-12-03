@@ -158,7 +158,7 @@
     PROJECTS.forEach(function (p) {
       var x, y, tries = 0;
       do {
-        x = 62 + r() * 32; y = 18 + r() * 58; tries++;
+        x = 72 + r() * 23; y = 18 + r() * 58; tries++;
       } while (tries < 40 && placed.some(function (q) { return Math.hypot(q[0] - x, (q[1] - y) * 0.6) < 9; }));
       placed.push([x, y]);
       var a = el("a", { class: "pin", href: projectUrl(p), "aria-label": p.title });
